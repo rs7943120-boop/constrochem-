@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      const basePath = '/'
+      const route = new URLSearchParams(window.location.search).get('p')
+      if (route) {
+        window.history.replaceState(null, '', basePath + route.replace(/^\/+/, ''))
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Constrochem Resource Pvt. Ltd. sources, imports and supplies speciality and commodity chemicals to businesses across India." />
+    <title>Chemical Importer &amp; Supplier in India | Constrochem</title>
+    <script type="module" crossorigin src="/assets/index-B2dOuD13.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DF7MUuJb.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+

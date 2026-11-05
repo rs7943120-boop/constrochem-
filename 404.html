@@ -1,0 +1,17 @@
+se<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading Constrochem</title>
+    <script>
+      const basePath = '/'
+      const route = window.location.pathname.startsWith(basePath)
+        ? window.location.pathname.slice(basePath.length)
+        : ''
+      const requested = '/' + route + window.location.search + window.location.hash
+      window.location.replace(basePath + '?p=' + encodeURIComponent(requested))
+    </script>
+  </head>
+  <body></body>
+</html>
