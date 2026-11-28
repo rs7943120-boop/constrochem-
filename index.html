@@ -2,12 +2,21 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      const basePath = '%BASE_URL%'
+      const route = new URLSearchParams(window.location.search).get('p')
+      if (route) {
+        window.history.replaceState(null, '', basePath + route.replace(/^\/+/, ''))
+      }
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>constrochem</title>
+    <meta name="description" content="Constrochem Resource Pvt. Ltd. sources, imports and supplies speciality and commodity chemicals to businesses across India." />
+    <title>Chemical Importer &amp; Supplier in India | Constrochem</title>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+

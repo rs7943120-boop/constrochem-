@@ -1,11 +1,11 @@
 import { BadgeCheck, FlaskConical, ShieldCheck } from 'lucide-react'
 import { Reveal, StaggerGroup, StaggerItem } from './AboutMotion'
+import scientistImage from '../assets/about/qualitycheck.png'
 
-const scientistImage = 'https://images.unsplash.com/photo-1748182448174-30c6b83443b9?auto=format&fit=crop&w=1500&q=85'
 const assurances = [
   { label: 'Stringent Quality Control', Icon: FlaskConical },
   { label: 'International Standards', Icon: BadgeCheck },
-  { label: 'Trusted Supply Partners', Icon: ShieldCheck },
+  { label: 'Supplier Coordination', Icon: ShieldCheck },
 ]
 
 function QualityAssurance() {
@@ -19,7 +19,7 @@ function QualityAssurance() {
           <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.23em] text-[#348921]">Our Commitment</p>
           <h2 className="text-4xl font-semibold tracking-[-0.04em] text-[#348921] sm:text-5xl">Quality <span className="text-[#348921]">Assurance</span></h2>
           <p className="mt-6 text-sm leading-7 text-[#348921] sm:text-base sm:leading-8">
-            We ensure that all our products meet applicable quality standards through stringent quality control and trusted supplier partnerships. Our focus is on delivering consistent quality, performance, and reliability to every customer.
+            We take a quality-conscious approach to sourcing and procurement. Product specifications and availability are reviewed against each enquiry, with clear communication to support informed purchasing decisions.
           </p>
           <StaggerGroup className="mt-7 grid gap-3 sm:grid-cols-3">
             {assurances.map(({ label, Icon }) => (

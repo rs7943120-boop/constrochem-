@@ -1,8 +1,7 @@
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import ProductsHero from '../components/ProductsHero'
-import ProductCategories from '../components/ProductCategories'
-import ProductsDetail from '../components/ProductsDetail'
+import Products from '../components/Products'
 import ProductCTA from '../components/ProductCTA'
 
 function ProductsPage() {
@@ -11,8 +10,7 @@ function ProductsPage() {
       <Navbar activeSection="products" />
       <main>
         <ProductsHero />
-        <ProductCategories />
-        <ProductsDetail />
+        <Products catalogue />
         <ProductCTA />
       </main>
       <Footer />

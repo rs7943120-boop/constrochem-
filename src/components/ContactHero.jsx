@@ -4,8 +4,8 @@ import labImage from '../assets/hero imged.png'
 
 const points = [
   { label: 'Quick Response', Icon: MessageCircleMore },
-  { label: 'Expert Support', Icon: Headset },
-  { label: 'Global Network', Icon: Network },
+  { label: 'Enquiry Support', Icon: Headset },
+  { label: 'Global Sourcing', Icon: Network },
   { label: 'Long-Term Partnership', Icon: Handshake },
 ]
 
@@ -17,11 +17,11 @@ function ContactHero() {
         <motion.div initial={reduceMotion ? false : { opacity: 0, x: -24 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.65 }} className="relative z-10 max-w-[720px]">
           <p className="mb-5 text-[10px] font-bold uppercase tracking-[0.25em] text-[#348921]">Contact Us</p>
           <h1 className="text-4xl font-semibold leading-[1.06] tracking-[-0.045em] text-[#348921] sm:text-5xl lg:text-6xl">Let’s Build a <span className="text-[#348921]">Stronger Tomorrow</span> Together</h1>
-          <p className="mt-6 max-w-[650px] text-sm leading-7 text-[#348921] sm:text-base sm:leading-8">Partner with Constrochem for high-quality chemical solutions. We are here to answer your queries, discuss your requirements and support your business with reliable products and expertise.</p>
+          <p className="mt-6 max-w-[650px] text-sm leading-7 text-[#348921] sm:text-base sm:leading-8">Share your chemical requirements with Constrochem Resource Pvt. Ltd. Our team can review your enquiry and assist with product availability, sourcing options, import coordination and supply requirements.</p>
           <a href="#contact-form" className="mt-7 inline-flex min-h-12 items-center gap-3 rounded-full bg-[#348921] px-6 text-sm font-semibold text-white transition hover:bg-[#348921] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#348921]">Send an Inquiry <ArrowDown size={16} /></a>
         </motion.div>
         <div className="relative min-h-[280px] overflow-hidden rounded-[1.75rem] bg-[#348921] shadow-xl sm:min-h-[350px] lg:min-h-[410px]">
-          <img src={labImage} alt="Laboratory glassware containing green chemical liquid" className="absolute inset-0 h-full w-full object-cover object-[65%_center]" />
+          <img src={labImage} alt="Chemical sourcing and supply enquiry support" className="absolute inset-0 h-full w-full object-cover object-[65%_center]" />
           <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-[#348921]/10 via-[#348921]/10 to-[#348921]/35" />
           <div className="absolute right-0 top-0 max-w-[210px] rounded-bl-2xl bg-[#348921]/85 px-5 py-5 text-[10px] font-semibold uppercase leading-5 tracking-[0.19em] text-white backdrop-blur-sm sm:max-w-[245px] sm:px-7 sm:py-6 sm:text-xs sm:leading-6">Chemicals for a safer, stronger tomorrow</div>
         </div>

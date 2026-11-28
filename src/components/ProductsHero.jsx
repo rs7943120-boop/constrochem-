@@ -21,12 +21,12 @@ function ProductsHero() {
       <div className="mx-auto grid min-h-[510px] max-w-[1440px] items-center gap-10 px-5 pb-14 pt-20 sm:px-8 sm:pb-16 lg:min-h-[570px] lg:grid-cols-[1.1fr_0.9fr] lg:px-10">
         <motion.div initial={reduceMotion ? false : { opacity: 0, x: -24 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7 }} className="max-w-[740px]">
           <p className="mb-5 text-[11px] font-bold uppercase tracking-[0.25em] text-white">Our Products</p>
-          <h1 className="text-4xl font-semibold leading-[1.06] tracking-[-0.045em] sm:text-5xl lg:text-6xl">High-Quality Chemical Materials for <span className="text-white">Diverse Industries</span></h1>
-          <p className="mt-6 max-w-[660px] text-sm leading-7 text-white/80 sm:text-base sm:leading-8">At Constrochem, we import and distribute premium chemical products from trusted global partners, delivering consistent quality, reliability, and innovative solutions for a wide range of industrial applications.</p>
-          <a href="#product-categories" className="mt-8 inline-flex min-h-12 items-center gap-3 rounded-full bg-[#348921] px-6 text-sm font-semibold text-white transition hover:bg-[#348921] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#348921]">Explore Categories <ArrowDown size={17} /></a>
+          <h1 className="text-4xl font-semibold leading-[1.06] tracking-[-0.045em] sm:text-5xl lg:text-6xl">Chemicals and Materials for <span className="text-[#D6F5C8]">Manufacturing</span></h1>
+          <p className="mt-6 max-w-[660px] text-sm leading-7 text-white/80 sm:text-base sm:leading-8">We supply materials that businesses use to make other products. Browse the categories below, or tell us what you make and our team can help you find a starting point. Product specifications and availability are confirmed on enquiry.</p>
+          <a href="#products" className="mt-8 inline-flex min-h-12 items-center gap-3 rounded-full bg-white px-6 text-sm font-semibold text-[#286E1B] shadow-lg shadow-black/10 transition hover:bg-[#EAF6E5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Explore Categories <ArrowDown size={17} /></a>
         </motion.div>
         <div aria-hidden="true" className="hidden min-h-[270px] items-end justify-end lg:flex">
-          <div className="max-w-[285px] border-l border-[#348921]/20 pl-5 text-xs uppercase leading-6 tracking-[0.22em] text-white/75">Thoughtfully sourced materials<br /><span className="text-white">for performance that lasts</span></div>
+          <div className="max-w-[285px] border-l border-white/35 pl-5 text-xs uppercase leading-6 tracking-[0.22em] text-white/75">Thoughtfully sourced materials<br /><span className="text-white">for performance that lasts</span></div>
         </div>
       </div>
       <div className="border-t border-white/10 bg-white text-[#348921]">

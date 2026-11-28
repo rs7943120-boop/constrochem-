@@ -47,7 +47,7 @@ function SustainabilityPage() {
               <h2 className="mt-4 text-4xl font-semibold leading-tight tracking-[-0.04em] text-[#18251b] sm:text-5xl">Better chemistry begins with better choices.</h2>
             </div>
             <div className="space-y-5 text-base leading-8 text-slate-600">
-              <p>As a partner to manufacturers and growing businesses, we understand that progress depends on the materials we choose and the way we use them. We aim to make those choices more considered, practical and responsible.</p>
+              <p>As a chemical sourcing and distribution partner to businesses, we recognize that responsible procurement and clear product information matter. We aim to make considered choices in the way we source materials and coordinate supply.</p>
               <p>Our sustainability journey is ongoing. We keep learning with our customers and suppliers, looking for opportunities to improve how we work and support solutions that contribute to a more resource-conscious future.</p>
             </div>
           </div>

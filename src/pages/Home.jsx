@@ -3,7 +3,9 @@ import Hero from '../components/Hero'
 import Expertise from '../components/Expertise'
 import Products from '../components/Products'
 import Industries from '../components/Industries'
-import WhyChooseUs from '../components/WhyChooseUs'
+import WhyChooseUs from '../components/contact'
+import WhatWeDo from '../components/WhatWeDo'
+import OurStrength from '../components/OurStrength'
 import Footer from '../components/Footer'
 
 function Home() {
@@ -12,12 +14,15 @@ function Home() {
       <Navbar />
       <main>
         <Hero />
-        <Expertise />
+          <WhyChooseUs />
+        <WhatWeDo />
         <Products />
         <Industries />
-        <WhyChooseUs />
+        <OurStrength />
+        <Expertise />
+
+      
         <section id="about" className="sr-only" aria-label="About Constrochem" />
-        <section id="strength" className="sr-only" aria-label="Our Strength" />
         <section id="sustainability" className="sr-only" aria-label="Sustainability" />
         <section id="contact" className="sr-only" aria-label="Contact Us" />
       </main>

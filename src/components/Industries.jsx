@@ -1,67 +1,81 @@
+
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
-import heroImage from '../assets/hero imged.png'
+import adhesivesImage from '../assets/home indusries/Adhesives & Sealants.png'
+import lubricantsImage from '../assets/home indusries/Lubricants.png'
+import paintsImage from '../assets/home indusries/Paints & Coatings.png'
+import plasticsImage from '../assets/home indusries/Plastics & Polymers.png'
+import printingInksImage from '../assets/home indusries/Printing Inks.png'
+import rubberImage from '../assets/home indusries/Rubber & Tyres.png'
 
 const industries = [
   {
     title: 'Paints & Coatings',
-    image: 'https://images.unsplash.com/photo-1525909002-1b05e0c869d8?auto=format&fit=crop&w=900&q=82',
-    alt: 'Paint rollers in several colours, including green',
+    description:
+      'Materials for coating and surface-protection formulations.',
+    image: paintsImage,
+    alt: 'Paint colours and coating materials',
+  },
+  {
+    title: 'Printing Inks',
+    description:
+      'Chemical materials and additives for printing ink applications.',
+    image: printingInksImage,
+    alt: 'Printing inks and colour materials',
   },
   {
     title: 'Adhesives & Sealants',
-    image: 'https://images.unsplash.com/photo-1646183524128-52ec1d41905c?auto=format&fit=crop&w=900&q=82',
-    alt: 'Adhesive material ready for precise application',
+    description:
+      'Resins, curing agents and ingredients for adhesive formulations.',
+    image: adhesivesImage,
+    alt: 'Industrial tools and adhesive application',
   },
   {
     title: 'Plastics & Polymers',
-    image: 'https://upload.wikimedia.org/wikipedia/commons/f/f9/Polypropylene_Pellets_-_DPLA_-_f7c2fa29d14525ce21219452f4a1a316.jpg',
-    alt: 'White polypropylene plastic granules',
+    description:
+      'Selected additives and materials for polymer applications.',
+    image: plasticsImage,
+    alt: 'Polypropylene plastic granules',
   },
   {
-    title: 'Construction Chemicals',
-    image: 'https://images.unsplash.com/photo-1761896171748-ca4e9c81b5de?auto=format&fit=crop&w=900&q=82',
-    alt: 'Modern construction site with tower cranes',
+    title: 'Rubber & Tyres',
+    description:
+      'Industrial chemical solutions for rubber processing and tyre applications.',
+    image: rubberImage,
+    alt: 'Automotive tyres and rubber applications',
   },
   {
-    title: 'Inks & Printing',
-    image: 'https://images.unsplash.com/photo-1758183961426-88d64eb5f787?auto=format&fit=crop&w=900&q=82',
-    alt: 'Industrial printing press with colourful ink rollers',
-  },
-  {
-    title: 'Automotive',
-    image: 'https://images.unsplash.com/photo-1762949857793-a62a1540d3eb?auto=format&fit=crop&w=900&q=82',
-    alt: 'Modern premium car outside a contemporary building',
-  },
-  {
-    title: 'Industrial Applications',
-    image: 'https://images.unsplash.com/photo-1777915627530-fc3decb749cf?auto=format&fit=crop&w=900&q=82',
-    alt: 'Large industrial refinery complex',
+    title: 'Lubricants',
+    description:
+      'Explore additives and chemical ingredients for lubricant formulations.',
+    image: lubricantsImage,
+    alt: 'Industrial machinery and lubrication',
   },
 ]
 
-const cards = {
+const containerVariants = {
   hidden: {},
-  show: { transition: { staggerChildren: 0.09, delayChildren: 0.12 } },
+  show: {
+    transition: {
+      staggerChildren: 0.1,
+      delayChildren: 0.1,
+    },
+  },
 }
 
-const card = {
-  hidden: { opacity: 0, y: 24 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] } },
-}
-
-function WorldMap() {
-  return (
-    <svg viewBox="0 0 1000 420" className="h-full w-full" aria-hidden="true">
-      <g fill="currentColor">
-        <path d="m91 106 33-27 53-10 32 14 17 27-18 19-3 24-30 15-12 29-22 3-10-22-21-4-5-23-28-8-5-18-22-5 10-14-8-16 19-4 4-10 16 10Zm91 120 20 8 15 24-5 23 18 21 1 23-16 20-9 36-18 20-15-25 2-27-13-26 4-25-15-20 6-23 15-10Zm186-128 23-17 38-7 23 12 12 22-17 10-24-5-18 10-25-7-19-18 7-10Zm75 38 28-25 47-2 28 14 29-6 34 16 35-8 30 13 39-5 30 16-17 18-41 4-18 17-27-8-24 18-15 25-26-2-15 21-31-9-10-22-25-12-4-21-29-6-21-17-32 7-15-18-29-3-21-18 10-15Zm50 93 27 7 18 18 25 11 16 26-4 37-19 14-8 29-18 25-16-16-4-37-15-19-4-27-21-20 7-25 16-23Zm193-7 27-11 38 6 19 20-14 18-33 8-30-11-20-16 13-14Zm74 94 23-12 25 5 17 23-12 23-25 6-22-17-6-28Z" />
-      </g>
-      <g fill="none" stroke="currentColor" strokeOpacity=".28" strokeWidth="1">
-        <path d="M50 210h900M500 24v372M215 35c53 96 53 254 0 350m570-350c-53 96-53 254 0 350" />
-        <ellipse cx="500" cy="210" rx="420" ry="178" />
-      </g>
-    </svg>
-  )
+const cardVariants = {
+  hidden: {
+    opacity: 0,
+    y: 24,
+  },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.55,
+      ease: [0.22, 1, 0.36, 1],
+    },
+  },
 }
 
 function Industries() {
@@ -69,66 +83,144 @@ function Industries() {
   const initialState = reduceMotion ? false : 'hidden'
 
   return (
-    <section id="industries" aria-labelledby="industries-heading" className="relative isolate overflow-hidden bg-white px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
-      <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-40 -z-10 h-[300px] w-[760px] -translate-x-1/2 text-[#348921] opacity-[0.10] sm:top-28 sm:h-[360px] sm:w-[920px] lg:top-20 lg:h-[420px] lg:w-[1080px]">
-        <WorldMap />
-      </div>
+    <section
+      id="industries"
+      aria-labelledby="industries-heading"
+      className="relative isolate overflow-hidden bg-[#F5F9F5] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24"
+    >
+      {/* Soft green background accents */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-40 top-20 -z-10 h-96 w-96 rounded-full bg-[#CDE8D2]/50 blur-3xl"
+      />
 
-      <div className="mx-auto max-w-[1760px]">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#D8EBE3]/60 blur-3xl"
+      />
+
+      <div className="mx-auto max-w-[1500px]">
+        {/* Heading */}
         <motion.div
           initial={initialState}
           whileInView="show"
-          variants={{ hidden: { opacity: 0, y: 22 }, show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } } }}
-          viewport={{ once: true, amount: 0.35 }}
-          className="mb-10 flex flex-col gap-6 md:mb-12 md:flex-row md:items-end md:justify-between"
+          variants={{
+            hidden: { opacity: 0, y: 20 },
+            show: {
+              opacity: 1,
+              y: 0,
+              transition: { duration: 0.6 },
+            },
+          }}
+          viewport={{ once: true, amount: 0.3 }}
+          className="mb-9 flex flex-col gap-5 md:mb-11 md:flex-row md:items-end md:justify-between"
         >
           <div>
-            <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.24em] text-[#348921]">Industries We Serve</p>
-            <h2 id="industries-heading" className="max-w-[760px] text-3xl font-semibold leading-[1.1] tracking-[-0.04em] text-[#348921] sm:text-4xl lg:text-5xl">
-              Powering Progress Across <span className="text-[#348921]">Industries</span>
+            <p className="mb-3 text-[11px] font-extrabold uppercase tracking-[0.24em] text-[#087744]">
+              Solutions Across Sectors
+            </p>
+
+            <h2
+              id="industries-heading"
+              className="text-3xl font-bold leading-tight tracking-[-0.04em] text-[#102B3A] sm:text-4xl lg:text-5xl"
+            >
+              Industries We Serve
             </h2>
-            <p className="mt-4 max-w-[650px] text-sm leading-6 text-[#348921] sm:text-base sm:leading-7">
-              Our chemical solutions are used across a wide range of industries, enabling innovation, performance, and sustainability.
+
+            <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
+              Helping businesses source chemicals for their
+              processes and end products.
             </p>
           </div>
+
           <motion.a
-            href="#industries"
-            whileHover={reduceMotion ? undefined : { color: '#348921' }}
-            className="group inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-[#348921] transition-colors focus-visible:rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#348921]"
+            href="#contact"
+            whileHover={reduceMotion ? undefined : { x: 4 }}
+            className="group inline-flex w-fit shrink-0 items-center gap-2 text-sm font-bold text-[#087744] focus-visible:rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#348921]"
           >
-            Explore All Industries
-            <motion.span className="transition-transform group-hover:translate-x-1" whileHover={reduceMotion ? undefined : { x: 4 }} transition={{ type: 'spring', stiffness: 300, damping: 18 }}>
-              <ArrowRight size={17} />
-            </motion.span>
+            Find a suitable product
+
+            <ArrowRight
+              size={17}
+              className="transition-transform duration-300 group-hover:translate-x-1"
+            />
           </motion.a>
         </motion.div>
 
+        {/* Industry image cards */}
         <motion.div
-          variants={cards}
+          variants={containerVariants}
           initial={initialState}
           whileInView="show"
           viewport={{ once: true, amount: 0.08 }}
-          className="grid grid-cols-1 gap-x-4 gap-y-7 min-[420px]:grid-cols-2 sm:gap-x-5 sm:gap-y-8 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-7 2xl:gap-x-4"
+          className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"
         >
-          {industries.map(({ title, image, alt }) => (
+          {industries.map((industry) => (
             <motion.article
-              key={title}
-              variants={card}
-              whileHover={reduceMotion ? undefined : { y: -5, boxShadow: '0 16px 28px rgba(52,137,33, 0.12)' }}
-              className="group overflow-hidden rounded-xl bg-white p-1.5 transition-shadow focus-within:ring-2 focus-within:ring-[#348921]"
+              key={industry.title}
+              variants={cardVariants}
+              whileHover={
+                reduceMotion
+                  ? undefined
+                  : {
+                      y: -5,
+                      transition: { duration: 0.25 },
+                    }
+              }
+              className="group relative isolate min-h-[260px] overflow-hidden rounded-2xl border border-white/70 bg-[#102B3A] shadow-sm transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(16,43,58,0.18)] sm:min-h-[285px] lg:min-h-[300px]"
             >
-              <div className="aspect-[1.18/1] overflow-hidden rounded-lg bg-white sm:aspect-[1.22/1]">
-                <motion.img
-                  src={image}
-                  alt={alt}
-                  loading="lazy"
-                  onError={(event) => { event.currentTarget.src = heroImage }}
-                  whileHover={reduceMotion ? undefined : { scale: 1.045 }}
-                  transition={{ duration: 0.45, ease: 'easeOut' }}
-                  className="h-full w-full object-cover"
-                />
+              {/* Background image */}
+              <motion.img
+                src={industry.image}
+                alt={industry.alt}
+                loading="lazy"
+                onError={(event) => {
+                  event.currentTarget.style.display = 'none'
+                }}
+                whileHover={
+                  reduceMotion ? undefined : { scale: 1.07 }
+                }
+                transition={{
+                  duration: 0.65,
+                  ease: 'easeOut',
+                }}
+                className="absolute inset-0 -z-20 h-full w-full object-cover"
+              />
+
+              {/* Dark overlay for readable text */}
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 -z-10 bg-gradient-to-t from-[#061923] via-[#102B3A]/55 to-[#102B3A]/10 transition-colors duration-300 group-hover:via-[#102B3A]/65"
+              />
+
+              {/* Green accent */}
+              <div
+                aria-hidden="true"
+                className="absolute inset-x-0 bottom-0 h-1 bg-[#55A83B] transition-all duration-300 group-hover:h-1.5"
+              />
+
+              {/* Text content */}
+              <div className="flex min-h-[260px] flex-col justify-end p-6 sm:min-h-[285px] sm:p-7 lg:min-h-[300px]">
+                <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#B9E6A8]">
+                  Chemical Solutions
+                </p>
+
+                <h3 className="max-w-[90%] text-xl font-bold leading-tight text-white sm:text-2xl">
+                  {industry.title}
+                </h3>
+
+                <p className="mt-3 max-w-[330px] text-sm leading-6 text-white/85">
+                  {industry.description}
+                </p>
+
+                <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-white">
+                  <span>Industry applications</span>
+                  <ArrowRight
+                    size={16}
+                    className="transition-transform duration-300 group-hover:translate-x-1"
+                  />
+                </div>
               </div>
-              <h3 className="flex min-h-[58px] items-center justify-center px-2 text-center text-[13px] font-semibold leading-snug text-[#348921] sm:text-sm">{title}</h3>
             </motion.article>
           ))}
         </motion.div>
@@ -137,5 +229,4 @@ function Industries() {
   )
 }
 
-export default Industries
-
+export default Industries;

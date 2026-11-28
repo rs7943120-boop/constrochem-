@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { ArrowRight, BadgeHelp, FlaskConical, Handshake, Headset, LoaderCircle } from 'lucide-react'
 import { motion, useReducedMotion } from 'framer-motion'
-import labImage from '../assets/hero imged.png'
+import contactImage from '../assets/contact/Modern Executive Office Overlooking Port.png'
 
 const products = ['Wax Products', 'UV Products', 'Carbon Black', 'Antioxidants', 'Speciality Grade', 'Soda Ash', 'Curing Agents', 'Other Products', 'General Inquiry']
 const services = [
@@ -66,7 +66,7 @@ function ContactForm() {
           </form>
         </motion.div>
         <div className="flex flex-col overflow-hidden rounded-3xl bg-[#348921] text-white shadow-lg">
-          <div className="relative min-h-[250px] flex-1 overflow-hidden sm:min-h-[330px]"><img src={labImage} alt="Chemical laboratory glassware" className="absolute inset-0 h-full w-full object-cover object-[65%_center] transition duration-700 hover:scale-[1.03]" /><div className="absolute inset-0 bg-gradient-to-t from-[#348921]/80 via-transparent to-transparent" /><p className="absolute bottom-5 left-5 text-xs font-semibold uppercase tracking-[0.18em] text-white sm:bottom-7 sm:left-7">Specialist support, whenever you need it</p></div>
+          <div className="relative min-h-[250px] flex-1 overflow-hidden sm:min-h-[330px]"><img src={contactImage} alt="Executive office overlooking a shipping port" className="absolute inset-0 h-full w-full object-cover object-center transition duration-700 hover:scale-[1.03]" /><div className="absolute inset-0 bg-gradient-to-t from-[#102B3A]/80 via-[#102B3A]/10 to-transparent" /><p className="absolute bottom-5 left-5 text-xs font-semibold uppercase tracking-[0.18em] text-white sm:bottom-7 sm:left-7">Specialist support, whenever you need it</p></div>
           <div className="grid grid-cols-1 gap-3 p-4 sm:grid-cols-2 sm:p-5">{services.map(({ title, detail, Icon }, index) => <motion.div key={title} initial={reduceMotion ? false : { opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.35, delay: index * 0.05 }} className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.06] p-3 transition hover:-translate-y-0.5 hover:bg-white/[0.1]"><Icon size={18} className="shrink-0 text-[#348921]" aria-hidden="true" /><span><span className="block text-xs font-semibold">{title}</span><span className="mt-1 block text-[11px] text-white/65">{detail}</span></span></motion.div>)}</div>
         </div>
       </div>

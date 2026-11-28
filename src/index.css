@@ -13,6 +13,13 @@
 }
 
 * { box-sizing: border-box; }
+a[href],
+button:not(:disabled),
+select,
+summary,
+[role="button"]:not([aria-disabled="true"]) { cursor: pointer; }
+button:disabled,
+[aria-disabled="true"] { cursor: not-allowed; }
 body { min-width: 320px; min-height: 100vh; margin: 0; }
 #root { min-height: 100vh; }
 

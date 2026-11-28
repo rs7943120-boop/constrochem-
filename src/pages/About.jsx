@@ -6,9 +6,8 @@ import MissionVisionValues from '../components/MissionVisionValues'
 import CompanyJourney from '../components/CompanyJourney'
 import GlobalSourcing from '../components/GlobalSourcing'
 import QualityAssurance from '../components/QualityAssurance'
-import Sustainability from '../components/Sustainability'
 import AboutCTA from '../components/AboutCTA'
-
+import ContactForm from '../components/ContactForm'
 function About() {
   return (
     <>
@@ -20,8 +19,8 @@ function About() {
         <CompanyJourney />
         <GlobalSourcing />
         <QualityAssurance />
-        <Sustainability />
         <AboutCTA />
+        <ContactForm />
       </main>
       <Footer />
     </>
